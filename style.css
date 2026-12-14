@@ -95,6 +95,12 @@ header p {
     box-shadow: 0 8px 20px #0005;
 }
 
+#searchMessage {
+    color: #e6bd91;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
 /* Current Weather */
 
 .current-weather {
@@ -161,6 +167,25 @@ header p {
     background: #ffffff0d;
     border: 1px solid #ffffff15;
     border-radius: 12px;
+}
+
+/* Temperature Toggle */
+
+#unitToggle {
+    margin-top: 25px;
+    padding: 13px 25px;
+    border: 1px solid #d4a675;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #d4a675, #9b704a);
+    color: #211710;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#unitToggle:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px #0005;
 }
 
 /* Forecast */

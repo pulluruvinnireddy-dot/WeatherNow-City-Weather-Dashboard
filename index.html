@@ -18,88 +18,66 @@
 
         <!-- Search Section -->
         <section class="search-section">
-            <form>
+            <form id="searchForm">
                 <label for="cityInput">Search City</label>
+
                 <input
                     type="text"
                     id="cityInput"
                     placeholder="Enter city name..."
                 >
-                <button type="button">Search</button>
+
+                <button type="submit">Search</button>
             </form>
+
+            <p id="searchMessage"></p>
         </section>
 
         <!-- Current Weather -->
         <section class="current-weather">
+
             <h2>Current Weather</h2>
-            <h3>Hyderabad</h3>
-            <div class="weather-icon">☀️</div>
-            <p class="temperature">32°C</p>
-            <p class="condition">Sunny</p>
+
+            <h3 id="cityName">Hyderabad</h3>
+
+            <div class="weather-icon" id="weatherIcon">☀️</div>
+
+            <p class="temperature" id="temperature">32°C</p>
+
+            <p class="condition" id="condition">Sunny</p>
 
             <div class="weather-details">
-                <p>💨 Wind Speed: 12 km/h</p>
-                <p>💧 Humidity: 45%</p>
+
+                <p id="windSpeed">💨 Wind Speed: 12 km/h</p>
+
+                <p id="humidity">💧 Humidity: 45%</p>
+
             </div>
+
+            <button type="button" id="unitToggle">
+                Switch to °F
+            </button>
+
         </section>
 
         <!-- Forecast Section -->
         <section class="forecast-section">
+
             <h2>7-Day Weather Forecast</h2>
 
-            <div class="forecast-container">
-
-                <div class="forecast-card">
-                    <h3>Monday</h3>
-                    <p>☀️</p>
-                    <p>32°C / 24°C</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Tuesday</h3>
-                    <p>🌤️</p>
-                    <p>30°C / 23°C</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Wednesday</h3>
-                    <p>☁️</p>
-                    <p>28°C / 22°C</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Thursday</h3>
-                    <p>🌧️</p>
-                    <p>26°C / 21°C</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Friday</h3>
-                    <p>⛅</p>
-                    <p>29°C / 22°C</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Saturday</h3>
-                    <p>☀️</p>
-                    <p>33°C / 25°C</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Sunday</h3>
-                    <p>🌤️</p>
-                    <p>31°C / 24°C</p>
-                </div>
-
+            <div class="forecast-container" id="forecastContainer">
             </div>
+
         </section>
 
+        <!-- Footer -->
         <footer>
-            <p>WeatherNow © 2026 | Built with HTML & CSS</p>
+            <p>WeatherNow © 2026 | Built with HTML, CSS & JavaScript</p>
         </footer>
 
     </div>
 
     <script src="script.js"></script>
+
 </body>
 </html>
