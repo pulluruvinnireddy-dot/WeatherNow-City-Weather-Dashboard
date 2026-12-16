@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WeatherNow - Live weather updates and 7-day forecasts for your city.">
     <title>WeatherNow - City Weather Dashboard</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -25,12 +26,29 @@
                     type="text"
                     id="cityInput"
                     placeholder="Enter city name..."
+                    autocomplete="off"
+                    required
                 >
 
                 <button type="submit">Search</button>
             </form>
 
-            <p id="searchMessage"></p>
+            <p id="searchMessage" role="status" aria-live="polite"></p>
+        </section>
+
+        <!-- Saved Cities Section -->
+        <section class="saved-cities-section">
+
+            <h2>⭐ My Saved Cities</h2>
+
+            <div
+                id="savedCitiesContainer"
+                class="saved-cities-container"
+                aria-label="Saved cities"
+            >
+                <p id="noSavedCities">No saved cities yet.</p>
+            </div>
+
         </section>
 
         <!-- Current Weather -->
@@ -38,7 +56,17 @@
 
             <h2>Current Weather</h2>
 
-            <h3 id="cityName">Hyderabad</h3>
+            <div class="city-heading">
+                <h3 id="cityName">Hyderabad</h3>
+
+                <button
+                    type="button"
+                    id="saveCityBtn"
+                    aria-label="Save current city to favourites"
+                >
+                    ⭐ Save City
+                </button>
+            </div>
 
             <div class="weather-icon" id="weatherIcon">☀️</div>
 
