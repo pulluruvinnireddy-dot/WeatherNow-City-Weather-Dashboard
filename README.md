@@ -59,7 +59,8 @@ https://github.com/pulluruvinnireddy-dot/WeatherNow-City-Weather-Dashboard
 
 ## Live Demo
 
-Add your GitHub Pages deployment URL here after publishing.
+
+[View WeatherNow Website](https://pulluruvinnireddy-dot.github.io/WeatherNow-City-Weather-Dashboard/)
 
 ## Author
 
